@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Fused Skincare</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#" data-path="/">
+      <img src="icons/icon48.png" alt="">
+      <span>FUSED</span>
+    </a>
+    <a class="cart" href="#" data-path="/cart" title="Open cart">Cart</a>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="active" data-tab="shop" role="tab">Shop</button>
+    <button data-tab="quiz" role="tab">Skin Quiz</button>
+    <button data-tab="offers" role="tab">Offers</button>
+  </nav>
+
+  <main>
+    <section id="shop" class="panel active">
+      <input id="search" type="search" placeholder="Search serums, sunscreen, face wash…" autocomplete="off">
+      <div id="chips" class="chips"></div>
+      <div id="grid" class="grid"><p class="muted">Loading products…</p></div>
+    </section>
+
+    <section id="quiz" class="panel">
+      <div id="quizBody"></div>
+    </section>
+
+    <section id="offers" class="panel">
+      <div class="delivery">
+        <h3>Delivery</h3>
+        <ul>
+          <li><b>FREE delivery</b> on orders over Rs 3,000</li>
+          <li>Rs 150 delivery under Rs 3,000</li>
+          <li>Cash on Delivery available</li>
+          <li>Delivered within 3 working days</li>
+        </ul>
+      </div>
+      <h3 class="section-title">Bundles &amp; deals</h3>
+      <div id="sale" class="grid"><p class="muted">Loading…</p></div>
+      <label class="toggle">
+        <input type="checkbox" id="notify">
+        <span>Notify me about new launches and restocks</span>
+      </label>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#" data-path="/collections/best-sellers">Best sellers</a>
+    <a href="#" data-path="/blogs/news">Skincare blog</a>
+    <a href="#" data-path="/pages/contact">Contact</a>
+  </footer>
+
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

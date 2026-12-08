@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Fused Skincare – Shop, Skin Quiz & Offers",
+  "short_name": "Fused",
+  "version": "1.0.0",
+  "description": "Shop Fused Skincare from your browser: search products, take a 30-second skin quiz, see offers and get alerts for new launches and restocks.",
+  "action": {
+    "default_title": "Fused Skincare",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["storage", "alarms", "notifications"],
+  "host_permissions": ["https://www.fused.pk/*"],
+  "homepage_url": "https://www.fused.pk/"
+}
